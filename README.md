@@ -1,6 +1,6 @@
 <div align="center">
 
-# SiRIMBA — Digital Administrative Document Management System
+# SiRIMBA — Sistem Registrasi Informasi Manajemen Berkas Administrasi
 
 **Sistem Registrasi Informasi Manajemen Berkas Administrasi**  
 Faculty of Forestry, Universitas Tanjungpura (FAHUTAN UNTAN)
@@ -114,6 +114,6 @@ flowchart TB
 
 ## Author
 
-**Ridho Prabowo** — Software Engineer (Universitas Tanjungpura)  
+**Ridho Prabowo** — Software Engineer (UPA. TIK Universitas Tanjungpura)  
 [![GitHub](https://img.shields.io/badge/GitHub-rdhproo-181717?style=flat-square&logo=github)](https://github.com/rdhproo)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rdhpro-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/rdhpro)
