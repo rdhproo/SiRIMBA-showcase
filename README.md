@@ -115,6 +115,6 @@ flowchart TB
 
 ## Author
 
-**Ridho Prabowo, S.Kom.** — Software Engineer (Universitas Tanjungpura)  
+**Ridho Prabowo, S.Kom.** — Software Engineer (UPA. TIK Universitas Tanjungpura)  
 [![GitHub](https://img.shields.io/badge/GitHub-rdhproo-181717?style=flat-square&logo=github)](https://github.com/rdhproo)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rdhpro-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/rdhpro)
