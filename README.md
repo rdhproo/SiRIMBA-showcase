@@ -1,6 +1,6 @@
 <div align="center">
 
-# SiRIMBA — Digital Administrative Document Management System
+# SiRIMBA — Sistem Registrasi Informasi Manajemen Berkas Administrasi
 
 **Sistem Registrasi Informasi Manajemen Berkas Administrasi**  
 Faculty of Forestry, Universitas Tanjungpura (FAHUTAN UNTAN)
